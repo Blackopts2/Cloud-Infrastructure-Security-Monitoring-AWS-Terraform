@@ -1,0 +1,2 @@
+# Cloud-Infrastructure-Security-Monitoring-AWS-Terraform-
+This project implements Defense-in-Depth security controls and automated monitoring across an AWS cloud environment using Terraform. By codifying least-privilege access, network segmentation, and centralized alerting as Infrastructure as Code (IaC), the environment achieves repeatable, auditable security posture and improved incident visibility.
